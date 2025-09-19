@@ -1,0 +1,215 @@
+/*HOME PAGE STARTING HERE*/
+body {
+    font-family: 'Times New Roman', Times, serif;   
+    background: linear-gradient(to bottom, rgb(12, 42, 68), rgb(31, 100, 161));;
+    color: aliceblue;
+    margin: 0px;
+}
+.header {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    color: rgb(12, 42, 68);
+    align-items: center; 
+    justify-content: space-between;
+}
+.header img {
+    width: 80px;
+    height: auto;
+    margin-right: auto;
+    margin-left: 10px;
+}
+.header h1 {  
+    margin: 0 auto;
+}
+.navbar {
+    display: flex;
+    font-size: 20px;
+    gap: 12px;
+    margin-left: auto;
+    margin-right: 10px;
+}
+.navbar a {
+    text-decoration: none;
+    color: rgb(12, 42, 68);
+    font-weight: bold;
+}
+.current a {
+    color: rgb(210, 196, 45);
+    font-weight: bolder;
+}
+.homecontentimages {
+    display: flex;
+    justify-content: center;
+}
+.homecontentimages img {
+    width: 633px;
+    height: auto;
+    margin: 0;
+}
+.homecontent h3 {
+    font-size: 25px;
+    margin: 0px;
+    text-align: center;
+}
+.homecontent p {
+    font-size: 20px;
+    text-align: justify;
+    margin: 20px;
+}
+.otherpages {
+    display: flex;
+    justify-content: space-around;
+    margin: 40px;
+    gap: 40px;
+}
+.hometopic, .homeabout {
+    text-align: center;
+}
+.hometopic img, .homeabout img {
+    width: 450px;
+    height: auto;
+    border: 5px solid white;
+    box-shadow: 0 0 15px rgba(243, 243, 186, 0.5);
+}
+.hometopic a, .homeabout a {
+    display: block;
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+/*TOPIC PAGE STARTING HERE*/
+.topiccontent p {
+    font-size: 30px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.topicsection1 {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+}
+.topicsection1 p {
+    font-size: 20px;
+    max-width: 320px;
+    text-align: justify;
+}
+.topichighlight1 {
+    color: rgb(243, 243, 186);
+    font-weight: bold;
+}
+.topicimage1 img{
+    border: 5px solid white;
+    width: 465px;
+    height: auto;
+    box-shadow: 0 0 30px rgba(243, 243, 186, 0.5);
+}
+.topicsection2 {
+    display: flex;
+    gap: 15px;
+    margin: 20px;
+}
+.topicimage2 img {
+    border: 5px solid white;
+    width: 355px;
+    height: auto;
+    box-shadow: 0 0 15px rgba(243, 243, 186, 0.5);
+}
+.topicsection2 p {
+    font-size: 20px;
+    text-align: justify;
+    align-self: center;
+}
+.topicimage3 img {
+    border: 5px solid white;
+    width: 355px;
+    height: auto;
+    box-shadow: 0 0 15px rgba(243, 243, 186, 0.5);
+}
+.topicsection3 {
+    margin: 20px;
+    margin-bottom: 40px;
+}
+.topicsection3 p {
+    font-size: 20px;
+    text-align: justify;
+}.topicfooter {
+    background-color: white;
+    position: relative;
+}
+.topicfooter p {
+    color: rgb(12, 42, 68);
+    font-size: 20px;
+    justify-self: center;
+    align-self: center;
+}
+
+/*ABOUT PAGE STARTING HERE*/
+.aboutheader {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    color: rgb(12, 42, 68);
+    justify-content: center;
+}
+.abouttitle img {
+    width: 80px;
+    height: auto;
+    position: absolute;
+    top: auto;
+    left: 15px;
+}
+.aboutcontent {
+    display: flex;
+    gap: 25px;
+    margin: 20px;
+    justify-content: center;
+}
+.aboutsection {
+    width: 38%;
+}
+.aboutsection h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.aboutsection p {
+    text-align: justify;
+    font-size: 20px;
+}
+.aboutsched img{
+    width: 800px;
+    height: auto;
+}
+.aboutfooter {
+    background-color: white;
+    position: relative;
+}
+.aboutfooter p {
+    color: rgb(12, 42, 68);
+    font-size: 20px;
+    justify-self: center;
+    align-self: center;
+}
+.sched {
+    margin-top: 20px;
+}
+
+/*FOR HIGHLIGHTS*/
+.highlights {
+    color: rgb(243, 243, 186);
+    font-weight: bold;
+}
+.titlehigh {
+    color: rgb(237, 225, 88);
+    font-weight: bold;
+}
+.footerhighlights {
+    font-weight: bold;
+}
+.references {
+    font-style: italic;
+}
